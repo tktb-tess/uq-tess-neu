@@ -14,18 +14,18 @@
     "pack-doc": "pnpm run build && pnpm pack --out ./arch/%s.tgz"
   },
   "devDependencies": {
-    "@astrojs/markdown-remark": "^7.3.6",
-    "@astrojs/sitemap": "^3.7.4",
-    "@astrojs/svelte": "^9.1.2",
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/svelte": "^9.1.6",
     "@shikijs/transformers": "^4.6.0",
-    "@tailwindcss/vite": "^4.3.4",
-    "@tktb-tess/util-fns": "^0.13.7",
+    "@tailwindcss/vite": "^4.3.5",
+    "@tktb-tess/util-fns": "^0.13.9",
     "@tktb-tess/xenharmonic-tool": "^0.6.1",
     "@uq-tess/plugin": "workspace:*",
-    "astro": "^7.4.7",
+    "astro": "^7.4.14",
     "katex": "~0.16.47",
-    "svelte": "^5.57.3",
-    "tailwindcss": "^4.3.4",
+    "svelte": "^5.59.2",
+    "tailwindcss": "^4.3.5",
     "type-fest": "^5.10.0",
     "valibot": "^1.5.0"
   }
