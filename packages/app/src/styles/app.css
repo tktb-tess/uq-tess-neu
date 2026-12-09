@@ -3,7 +3,6 @@
 @import 'tailwindcss';
 @import './util.css';
 @import './theme.css';
-@import 'katex/dist/katex.min.css';
 
 /* default styles */
 
