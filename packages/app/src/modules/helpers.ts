@@ -7,7 +7,7 @@ export function getTag(o: unknown): string {
 export function getElementById<T extends Element>(
   id: string,
   Kind: Constructor<T>,
-) {
+): T {
   const elem: Element | null = document.getElementById(id);
 
   if (!(elem instanceof Kind)) {
@@ -24,7 +24,7 @@ export function querySelector<T extends Element>(
   parent: ParentNode,
   query: string,
   Kind: Constructor<T>,
-) {
+): T {
   const elem = parent.querySelector(query);
 
   if (!(elem instanceof Kind)) {
@@ -41,7 +41,7 @@ export function querySelectorAll<T extends Element>(
   parent: ParentNode,
   query: string,
   Kind: Constructor<T>,
-) {
+): T[] {
   const elems = parent.querySelectorAll(query);
 
   return Array.from(elems, (elem) => {

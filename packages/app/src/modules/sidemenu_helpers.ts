@@ -11,9 +11,9 @@ function getDAndCSet() {
       '.__sidemenu-root > details',
       HTMLDetailsElement,
     );
-
+    
     dAndCSet = d_.map((details) => {
-      const content = querySelector(details, '.__content', HTMLDivElement);
+      const content = querySelector(details as ParentNode, '.__content', HTMLDivElement);
       return [details, content];
     });
   }

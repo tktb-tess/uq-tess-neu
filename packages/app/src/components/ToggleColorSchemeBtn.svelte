@@ -2,7 +2,7 @@
   import { isColorScheme, type ColorScheme } from '$/modules/consts';
   import { onMount } from 'svelte';
 
-  let mode: ColorScheme = $state('light dark');
+  let mode = $state<ColorScheme>('light dark');
 
   onMount(() => {
     const colorScheme = localStorage.getItem('color-scheme');

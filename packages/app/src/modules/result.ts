@@ -3,35 +3,27 @@ interface Success<T> {
   value: T;
 }
 
-function Success<T>(value: T): Success<T> {
-  return {
-    status: 'success',
-    value,
-  };
-}
-
 interface Failed<E> {
   readonly status: 'failed';
   error: E;
-}
-
-function Failed<E>(error: E): Failed<E> {
-  return {
-    status: 'failed',
-    error,
-  };
 }
 
 interface Indefinite {
   readonly status: 'indefinite';
 }
 
-function Indefinite(): Indefinite {
-  return {
-    status: 'indefinite',
-  };
-}
+const Success = <T>(value: T): Success<T> => {
+  return { status: 'success', value };
+};
 
-export { Success, Failed, Indefinite };
+const Failed = <E>(error: E): Failed<E> => {
+  return { status: 'failed', error };
+};
 
-export type Result<T, E> = Success<T> | Failed<E> | Indefinite;
+const Indefinite = (): Indefinite => {
+  return { status: 'indefinite' };
+};
+
+type Result<T, E> = Success<T> | Failed<E> | Indefinite;
+
+export { Success, Failed, Indefinite, type Result };
