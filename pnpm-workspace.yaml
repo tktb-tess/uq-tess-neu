@@ -1,3 +1,7 @@
+allowBuilds:
+  esbuild: true
+  workerd: true
+
 minimumReleaseAge: 4320
 
 minimumReleaseAgeExclude:
@@ -5,4 +9,3 @@ minimumReleaseAgeExclude:
 
 packages:
   - 'packages/*'
-

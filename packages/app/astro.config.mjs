@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import cloudflare from '@astrojs/cloudflare';
 import tailwindcss from '@tailwindcss/vite';
 import svelte from '@astrojs/svelte';
 import { rehypeHeadingIds, unified } from '@astrojs/markdown-remark';
@@ -9,6 +10,7 @@ import * as P from '@uq-tess/plugin';
 
 // https://astro.build/config
 export default defineConfig({
+  adapter: cloudflare(),
   output: 'static',
   site: 'https://tktb-tess.dev',
   integrations: [
@@ -23,15 +25,9 @@ export default defineConfig({
       },
     }),
   ],
-  vite: {
-    plugins: [tailwindcss()],
-  },
-  server: {
-    port: 8000,
-  },
-  build: {
-    inlineStylesheets: 'never',
-  },
+  vite: { plugins: [tailwindcss()] },
+  server: { port: 8000 },
+  build: { inlineStylesheets: 'never' },
   markdown: {
     processor: unified({
       remarkPlugins: [
@@ -52,9 +48,7 @@ export default defineConfig({
           P.rehypeAutolinkHeadings,
           {
             behavior: 'wrap',
-            properties: {
-              className: ['auto-link'],
-            },
+            properties: { className: ['auto-link'] },
           },
         ],
       ],
