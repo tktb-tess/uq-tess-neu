@@ -8,7 +8,6 @@ import sitemap, { ChangeFreqEnum } from '@astrojs/sitemap';
 import { transformerNotationDiff } from '@shikijs/transformers';
 import * as P from '@uq-tess/plugin';
 
-// https://astro.build/config
 export default defineConfig({
   adapter: cloudflare(),
   output: 'static',
