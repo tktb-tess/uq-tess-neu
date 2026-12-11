@@ -7,5 +7,6 @@ export default {
   compilerOptions: {
     runes: (o) =>
       o.filename.split(/[/\\]/).includes('node_modules') ? undefined : true,
+    experimental: { async: true },
   },
 };
