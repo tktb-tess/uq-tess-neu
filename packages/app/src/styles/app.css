@@ -173,12 +173,7 @@
       @apply border-be border-border;
     }
 
-    :where(
-      &
-        > :is(thead, tbody)
-        > tr
-        > :is(td, th):is(:not(:first-child), .need-border)
-    ) {
+    :where(& > :is(thead, tbody) > tr > :is(td, th):is(:not(:first-child), .need-border)) {
       @apply border-s border-border;
     }
 

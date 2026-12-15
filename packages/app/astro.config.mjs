@@ -29,11 +29,7 @@ export default defineConfig({
   build: { inlineStylesheets: 'never' },
   markdown: {
     processor: unified({
-      remarkPlugins: [
-        P.remarkMath,
-        P.remarkDirective,
-        [P.remarkToc, { heading: '目次' }],
-      ],
+      remarkPlugins: [P.remarkMath, P.remarkDirective, [P.remarkToc, { heading: '目次' }]],
       remarkRehype: {
         handlers: {
           table: P.tableHandler,

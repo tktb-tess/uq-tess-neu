@@ -3,7 +3,6 @@
 
 <script is:inline>
   const s = localStorage.getItem('color-scheme');
-  const v =
-    s === 'light dark' || s === 'light' || s === 'dark' ? s : 'light dark';
+  const v = s === 'light dark' || s === 'light' || s === 'dark' ? s : 'light dark';
   document.documentElement.setAttribute('data-color-scheme', v);
 </script>

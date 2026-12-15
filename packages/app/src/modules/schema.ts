@@ -13,10 +13,7 @@ export type TodayWord = ReadonlyDeep<v.InferOutput<typeof todayWordSchema>>;
 
 export function parseTodayWord(
   o: unknown,
-): Result<
-  TodayWord,
-  v.ValiError<v.BaseSchema<unknown, unknown, v.BaseIssue<unknown>>>
-> {
+): Result<TodayWord, v.ValiError<v.BaseSchema<unknown, unknown, v.BaseIssue<unknown>>>> {
   const r = v.safeParse(todayWordSchema, o);
   if (r.success) {
     return Success(r.output);

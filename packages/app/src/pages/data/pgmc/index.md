@@ -6,6 +6,7 @@ description: ゲルマン祖語
 
 - [音韻法則](/data/pgmc/sound_laws/)
 - [名詞](/data/pgmc/noun/)
+
 <!-- - [動詞](/data/pgmc/verb/) -->
 
 ## 略記

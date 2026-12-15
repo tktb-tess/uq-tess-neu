@@ -5,7 +5,6 @@ title: ヴェンズラン語 スワデシュ・リスト
 
 ### 目次
 
-
 ## リスト
 
 | No. | English        | Venzlendisç | 日本語 | 発音 |

@@ -22,33 +22,33 @@ const h1Title = isHome ? SITE_NAME : title;
 ---
 
 <BaseLayout {pageData}>
-  <div class='__container'>
+  <div class="__container">
     <header>
       <XHeader title={h1Title} />
     </header>
-    <aside class='__lside'>
-      <div class='__sticky'>
+    <aside class="__lside">
+      <div class="__sticky">
         <SideMenu />
       </div>
     </aside>
     <DrawerMenu />
     <main>
       <BreadCrumb path={pathname} />
-      <div class='__color-scheme-btn'>
+      <div class="__color-scheme-btn">
         <ToggleColorSchemeBtn client:load />
       </div>
-      <div class='__main-contents'>
+      <div class="__main-contents">
         <slot />
       </div>
     </main>
-    <aside class='__rside'></aside>
+    <aside class="__rside"></aside>
     <footer>
       <XFooter />
     </footer>
   </div>
 </BaseLayout>
 
-<style lang='postcss'>
+<style lang="postcss">
   @reference '$/styles/app.css';
 
   @layer components {

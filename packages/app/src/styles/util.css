@@ -18,10 +18,7 @@
     minmax(min(calc(var(--spacing) * --value(integer)), 100%), 1fr)
   );
 
-  grid-template-columns: repeat(
-    auto-fill,
-    minmax(min(--value([*]), 100%), 1fr)
-  );
+  grid-template-columns: repeat(auto-fill, minmax(min(--value([*]), 100%), 1fr));
 }
 
 @utility cols-auto-fit-* {

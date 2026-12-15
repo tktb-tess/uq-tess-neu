@@ -2,28 +2,28 @@
 import SideMenu from './SideMenu.astro';
 ---
 
-<dialog id='sidemenu-drawer' closedby='any'>
+<dialog id="sidemenu-drawer" closedby="any">
   <button
-    type='button'
-    id='sidemenu-drawer-close-btn'
-    class='btn-theme-1'
-    aria-label='サイドメニューを閉じる'
+    type="button"
+    id="sidemenu-drawer-close-btn"
+    class="btn-theme-1"
+    aria-label="サイドメニューを閉じる"
   ></button>
   <SideMenu />
 </dialog>
 
 <button
-  type='button'
-  id='sidemenu-drawer-open-btn'
-  class='btn-theme-1'
-  aria-label='サイドメニューを開く'
+  type="button"
+  id="sidemenu-drawer-open-btn"
+  class="btn-theme-1"
+  aria-label="サイドメニューを開く"
 >
   <span></span>
   <span></span>
   <span></span>
 </button>
 
-<style lang='postcss'>
+<style lang="postcss">
   @reference '$/styles/app.css';
 
   @layer components {
@@ -91,10 +91,7 @@ import SideMenu from './SideMenu.astro';
 
   const drawer = getElementById('sidemenu-drawer', HTMLDialogElement);
   const openBtn = getElementById('sidemenu-drawer-open-btn', HTMLButtonElement);
-  const closeBtn = getElementById(
-    'sidemenu-drawer-close-btn',
-    HTMLButtonElement,
-  );
+  const closeBtn = getElementById('sidemenu-drawer-close-btn', HTMLButtonElement);
 
   openBtn.addEventListener('click', (ev) => {
     ev.preventDefault();

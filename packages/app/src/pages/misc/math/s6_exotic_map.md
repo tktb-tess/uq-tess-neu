@@ -67,7 +67,7 @@ H_{\psi_\sigma(i)} = \sigma H_i \sigma^{-1}
 
 と対応付けられる。
 
-5元体上の1次元射影直線 $\mathbf{P}^1 \mathbb{F}_5$ は 
+5元体上の1次元射影直線 $\mathbf{P}^1 \mathbb{F}_5$ は
 
 ```math
 \mathbf{P}^1 \mathbb{F}_5 \ni [x:y] \mapsto

@@ -4,6 +4,7 @@ title: データ
 ---
 
 <!-- - [人工言語製作者に50の質問](/data/100_shitsumon/) -->
+
 - [古英語（未完成）](/data/aenglisc/)
 - [ゲルマン祖語（未完成）](/data/pgmc/)
 - [フィンランド語（未完成）](/data/suomi/)

@@ -5,23 +5,21 @@ allowBuilds:
 minimumReleaseAge: 4320
 
 minimumReleaseAgeExclude:
-  - "@tktb-tess/"
+  - '@tktb-tess/'
   - vite-plus
-  - "@voidzero-dev/*"
+  - '@voidzero-dev/*'
   - oxlint
-  - "@oxlint/*"
+  - '@oxlint/*'
   - tsrs
-  - "@tsrs/*"
+  - '@tsrs/*'
   - oxfmt
-  - "@oxfmt/*"
+  - '@oxfmt/*'
   - vitest
-  - "@vitest/*"
+  - '@vitest/*'
 
 packages:
-  - "packages/*"
+  - 'packages/*'
 
 catalog:
   typescript: ^6.0.3
-  "@types/node": ^26.6.12
-
-
+  '@types/node': ^26.6.12

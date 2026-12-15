@@ -4,10 +4,7 @@ export function getTag(o: unknown): string {
   return Object.prototype.toString.call(o);
 }
 
-export function getElementById<T extends Element>(
-  id: string,
-  Kind: Constructor<T>,
-): T {
+export function getElementById<T extends Element>(id: string, Kind: Constructor<T>): T {
   const elem: Element | null = document.getElementById(id);
 
   if (!(elem instanceof Kind)) {

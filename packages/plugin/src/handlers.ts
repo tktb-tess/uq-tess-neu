@@ -88,9 +88,9 @@ function _tdHandler(node: TextDirective): Hast.ElementContent {
 
 /**
  * Text directive handler
- * @param _ 
+ * @param _
  * @param node text directive
- * @returns 
+ * @returns
  */
 export const tdHandler: Handler = (_, node: TextDirective) => {
   return _tdHandler(node);
@@ -131,9 +131,9 @@ function tcHandler(tc: Mdast.TableCell, tag: 'td' | 'th') {
 
 /**
  * Table handler
- * @param _ 
+ * @param _
  * @param node table
- * @returns 
+ * @returns
  */
 export const tableHandler: Handler = (_, node: Mdast.Table) => {
   const [head, ...body] = node.children;
@@ -142,18 +142,14 @@ export const tableHandler: Handler = (_, node: Mdast.Table) => {
     throw TypeError('unexpected: `head` is undefined');
   }
 
-  const headThs = head.children
-    .map((th) => tcHandler(th, 'th'))
-    .filter((e) => e != null);
+  const headThs = head.children.map((th) => tcHandler(th, 'th')).filter((e) => e != null);
 
   const cond = headThs.some((th) => th.children.length > 0);
 
   const thead = cond ? h('thead', h('tr', headThs)) : null;
 
   const bodyTrs = body.map((row) => {
-    return row.children
-      .map((td) => tcHandler(td, 'td'))
-      .filter((e) => e != null);
+    return row.children.map((td) => tcHandler(td, 'td')).filter((e) => e != null);
   });
 
   // 左罫線が正しく表示されるようにする

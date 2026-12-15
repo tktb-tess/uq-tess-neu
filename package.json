@@ -1,11 +1,15 @@
 {
   "name": "monorepo-root",
   "version": "0.1.0",
-  "type": "module",
   "private": true,
+  "type": "module",
   "scripts": {
     "app": "pnpm -F @uq-tess/app",
-    "plugin": "pnpm -F @uq-tess/plugin"
+    "plugin": "pnpm -F @uq-tess/plugin",
+    "fmt": "oxfmt"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.83.0"
   },
   "devEngines": {
     "packageManager": {
@@ -14,8 +18,5 @@
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.27.0",
-  "devDependencies": {
-    "oxfmt": "^0.83.0"
-  }
+  "packageManager": "pnpm@12.27.0"
 }

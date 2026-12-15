@@ -4,14 +4,14 @@ import { SITE_NAME } from '$/modules/consts';
 interface Props {}
 ---
 
-<div class='__title-header-root'>
-  <div class='__logo' id='site-logo'>
-    <img src='/site_logo_weiss.svg' alt='サイトロゴ' />
+<div class="__title-header-root">
+  <div class="__logo" id="site-logo">
+    <img src="/site_logo_weiss.svg" alt="サイトロゴ" />
   </div>
-  <h1 class='__name'>{SITE_NAME}</h1>
+  <h1 class="__name">{SITE_NAME}</h1>
 </div>
 
-<style lang='postcss'>
+<style lang="postcss">
   @reference '$/styles/app.css';
 
   @layer components {
@@ -20,7 +20,7 @@ interface Props {}
       --start: hsl(270 100 40 / 40%);
       background-image: linear-gradient(to bottom right in oklch, var(--start), transparent 80%);
     }
-    
+
     .__logo {
       @apply animate-up-down reduced-motion:animate-none block-full;
 

@@ -22,7 +22,6 @@ description: フィンランド語 格変化
 | A    | a, ä                               |
 | N    | n, l, r                            |
 
-
 ## 表
 
 <div class="contents [&_:where(tr:nth-child(odd)>td:first-child)]:font-feature-tnum [&_:where(tr:nth-child(odd)>td:first-child)]:text-end">
@@ -115,11 +114,11 @@ description: フィンランド語 格変化
 | :e          | :e               | 複  | -CVmet  | -CVmien<br>-ĈVnten | -CVmiA        | -CVmiin  | :e                                                 | :e              |
 | :s[34]{r=2} | :s[onneton]{r=2} | 単  | -tOn    | -ttOmAn            | -tOntA        | -ttOmAAn | :s[⟨-ttOmA-⟩, 否定分詞 ⟨-mAttOmA-⟩<br>3音節+]{r=2} | :s[penult]{r=2} |
 | :e          | :e               | 複  | -ttOmAt | -ttOmien           | -ttOmiA       | -ttOmiin | :e                                                 | :e              |
-| :s[35]{r=2} | :s[lämmin]{r=2}  | 単  | -ĈVn    | -CVmAn             | -ĈVntA        | -CVmAAn  | :s[*lämmin, hapan* のみ ⟨-mA-⟩<br>3音節+]{r=2}     | :s[penult]{r=2} |
+| :s[35]{r=2} | :s[lämmin]{r=2}  | 単  | -ĈVn    | -CVmAn             | -ĈVntA        | -CVmAAn  | :s[_lämmin, hapan_ のみ ⟨-mA-⟩<br>3音節+]{r=2}     | :s[penult]{r=2} |
 | :e          | :e               | 複  | -CVmAt  | -CVmien            | -CVmiA        | -CVmiin  | :e                                                 | :e              |
 | :s[36]{r=2} | :s[sisin]{r=2}   | 単  | -in     | -immAn             | -intA         | -impAAn  | :s[形容詞最上級 ⟨-impA-⟩<br>2音節+]{r=2}           | :s[penult]{r=2} |
 | :e          | :e               | 複  | -immAt  | -impien<br>-inten  | -impiA        | -impiin  | :e                                                 | :e              |
-| :s[37]{r=2} | :s[vasen]{r=2}   | 単  | -n      | -mman              | -nta<br>-mpaa | -mpaan   | :s[*vasen* のみ ⟨-mpa-⟩<br>3音節+]{r=2}            | :s[penult]{r=2} |
+| :s[37]{r=2} | :s[vasen]{r=2}   | 単  | -n      | -mman              | -nta<br>-mpaa | -mpaan   | :s[_vasen_ のみ ⟨-mpa-⟩<br>3音節+]{r=2}            | :s[penult]{r=2} |
 | :e          | :e               | 複  | -mmat   | -mpien<br>-nten    | -mpia         | -mpiin   | :e                                                 | :e              |
 
 | No.         | 例              | 数  | 主格 | 属格           | 分格 | 入格  | 備考                      | 階梯          |
@@ -141,7 +140,7 @@ description: フィンランド語 格変化
 | ----------- | --------------- | --- | ----- | -------------- | ------ | ------------------- | ------------------------------------ | --------------- |
 | :s[41]{r=2} | :s[vieras]{r=2} | 単  | -ĈVs  | -CVVn          | -CVstA | -CVVseen            | :s[長母音<br>2音節]{r=2}             | :s[penult]{r=2} |
 | :e          | :e              | 複  | -CVVt | -CViden        | -CVitA | -CVisiin            | :e                                   | :e              |
-| :s[42]{r=2} | :s[mies]{r=2}   | 単  | -s    | -hen           | -stä   | -heen               | :s[*mies* のみ ⟨-he-⟩<br>2音節]{r=2} | :s[none]{r=2}   |
+| :s[42]{r=2} | :s[mies]{r=2}   | 単  | -s    | -hen           | -stä   | -heen               | :s[_mies_ のみ ⟨-he-⟩<br>2音節]{r=2} | :s[none]{r=2}   |
 | :e          | :e              | 複  | -het  | -sten<br>-hien | -hiä   | -hiin               | :e                                   | :e              |
 | :s[43]{r=2} | :s[ohut]{r=2}   | 単  | -ĈUt  | -CUen          | -CUttA | -CUeen              | :s[⟨-ue-⟩, ⟨-ye-⟩<br>3音節+]{r=2}    | :s[penult]{r=2} |
 | :e          | :e              | 複  | -CUet | -CUiden        | -CUitA | -CUisiin<br>-CUihin | :e                                   | :e              |
@@ -152,7 +151,7 @@ description: フィンランド語 格変化
 | ----------- | ------------------ | --- | ----- | ------ | ----- | ------ | -------------------------------------- | -------------- |
 | :s[45]{r=2} | :s[kahdeksas]{r=2} | 単  | -s    | -nnen  | -ttA  | -nteen | :s[序数詞 ⟨-nte-⟩]{r=2}                | :s[final]{r=2} |
 | :e          | :e                 | 複  | -nnet | -nsien | -nsiA | -nsiin | :e                                     | :e             |
-| :s[46]{r=2} | :s[tuhat]{r=2}     | 単  | -t    | -nnen  | -tta  | -nteen | :s[*tuhat* のみ ⟨-nte-⟩<br>3音節]{r=2} | :s[final]{r=2} |
+| :s[46]{r=2} | :s[tuhat]{r=2}     | 単  | -t    | -nnen  | -tta  | -nteen | :s[_tuhat_ のみ ⟨-nte-⟩<br>3音節]{r=2} | :s[final]{r=2} |
 | :e          | :e                 | 複  | -nnet | -nsien | -nsia | -nsiin | :e                                     | :e             |
 
 | No.         | 例               | 数  | 主格 | 属格   | 分格  | 入格              | 備考                                   | 階梯          |
@@ -167,9 +166,8 @@ description: フィンランド語 格変化
 
 | No.         | 例                       | 数  | 主格              | 属格                            | 分格               | 入格                               | 備考                                             | 階梯            |
 | ----------- | ------------------------ | --- | ----------------- | ------------------------------- | ------------------ | ---------------------------------- | ------------------------------------------------ | --------------- |
-| :s[49]{r=2} | :s[askel<br>askele]{r=2} | 単  | -ĈVN<br>-CVNe     | -CVNen<br>-CVNeen               | -ĈVNtA<br>-CVNettA | -CVNeeseen                         | :s[*hame, sisar*<br>どちらの変化形もとれる]{r=2} | :s[penult]{r=2} |
+| :s[49]{r=2} | :s[askel<br>askele]{r=2} | 単  | -ĈVN<br>-CVNe     | -CVNen<br>-CVNeen               | -ĈVNtA<br>-CVNettA | -CVNeeseen                         | :s[_hame, sisar_<br>どちらの変化形もとれる]{r=2} | :s[penult]{r=2} |
 | :e          | :e                       | 複  | -CVNet<br>-CVNeet | -CVNien<br>-ĈVNten<br>-CVNeiden | -CVNiA<br>-CVNeitA | -CVNiin<br>-CVNeisiin<br>-CVNeihin | :e                                               | :e              |
-
 
 | No.         | 例                 | 数  | 主格        | 属格                           | 分格         | 入格            | 備考                                        |
 | ----------- | ------------------ | --- | ----------- | ------------------------------ | ------------ | --------------- | ------------------------------------------- |

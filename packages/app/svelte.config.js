@@ -5,8 +5,7 @@ import { vitePreprocess } from '@astrojs/svelte';
 export default {
   preprocess: [vitePreprocess()],
   compilerOptions: {
-    runes: (o) =>
-      o.filename.split(/[/\\]/).includes('node_modules') ? undefined : true,
+    runes: (o) => (o.filename.split(/[/\\]/).includes('node_modules') ? undefined : true),
     experimental: { async: true },
   },
 };

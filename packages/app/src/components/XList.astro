@@ -15,22 +15,16 @@ const { data, class: cName } = Astro.props;
 ---
 
 <ul class={cName}>
-  {
-    data.map((datum) => {
-      if (typeof datum === 'string') {
-        return (
-          <li>
-            <p>{datum}</p>
-          </li>
-        );
-      } else {
-        const [text, opt] = datum;
-        return (
-          <li class={opt.class}>
-            {opt.rawHTML ? <p set:html={text} /> : <p>{text}</p>}
-          </li>
-        );
-      }
-    })
-  }
+  {data.map((datum) => {
+    if (typeof datum === 'string') {
+      return (
+        <li>
+          <p>{datum}</p>
+        </li>
+      );
+    } else {
+      const [text, opt] = datum;
+      return <li class={opt.class}>{opt.rawHTML ? <p set:html={text} /> : <p>{text}</p>}</li>;
+    }
+  })}
 </ul>

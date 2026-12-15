@@ -52,8 +52,7 @@
   --default-transition-timing-function: cubic-bezier(0.25, 0, 0.1, 1);
 
   /* contextual-alt, alt-1, l-with-tail, I-with-serif, G-with-spur, alt-eszet, round-quotes-commas */
-  --default-font-feature-settings:
-    'calt', 'cv01', 'cv05', 'cv08', 'cv10', 'cv07', 'ss03';
+  --default-font-feature-settings: 'calt', 'cv01', 'cv05', 'cv08', 'cv10', 'cv07', 'ss03';
 
   /* tabular-figures */
   --features-tnum: var(--default-font-feature-settings), 'tnum';

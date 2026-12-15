@@ -42,14 +42,14 @@ const categories: readonly List[] = [
 const name = 'sidemenu-accordion';
 ---
 
-<nav class='__sidemenu-root' aria-label='サイドメニュー'>
+<nav class="__sidemenu-root" aria-label="サイドメニュー">
   {categories.map(({ summaryText, prefixPath, items }) => {
     return (
       <details {name}>
         <summary>
           <p>{summaryText}</p>
         </summary>
-        <div class='__content'>
+        <div class="__content">
           <ul>
             {items.map(({ text, href: h_ }) => {
               const href = prefixPath + h_;
@@ -66,7 +66,7 @@ const name = 'sidemenu-accordion';
   })}
 </nav>
 
-<style lang='postcss'>
+<style lang="postcss">
   @reference '$/styles/app.css';
 
   @layer components {

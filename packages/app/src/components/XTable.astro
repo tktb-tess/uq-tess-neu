@@ -16,13 +16,7 @@ interface Props {
   readonly class?: string;
 }
 
-const {
-  data,
-  caption,
-  headRowNum = 1,
-  headColNum: h_ = 1,
-  class: cName,
-} = Astro.props;
+const { data, caption, headRowNum = 1, headColNum: h_ = 1, class: cName } = Astro.props;
 
 const rowNum = data.length;
 const headData = data.slice(0, headRowNum);
@@ -30,60 +24,21 @@ const bodyData = data.slice(headRowNum);
 const headCols = typeof h_ === 'number' ? [...Array(rowNum)].map(() => h_) : h_;
 ---
 
-<div class='table-container'>
+<div class="table-container">
   <table class={cName}>
     {caption && <caption>{caption}</caption>}
 
-    {
-      headData.length > 0 && (
-        <thead>
-          {headData.map((row) => {
-            return (
-              <tr>
-                {row.map((cell) => {
-                  if (typeof cell === 'string') {
-                    return <th>{cell}</th>;
-                  } else {
-                    const [text, opt] = cell;
-                    const {
-                      rSpan: rowspan,
-                      rawHTML = false,
-                      cSpan: colspan,
-                      class: cName,
-                    } = opt;
-
-                    return (
-                      <th {colspan} {rowspan} class={cName}>
-                        {rawHTML ? <Fragment set:html={text} /> : text}
-                      </th>
-                    );
-                  }
-                })}
-              </tr>
-            );
-          })}
-        </thead>
-      )
-    }
-    <tbody>
-      {
-        bodyData.map((row, i) => {
-          const cols = headCols.at(i) ?? 0;
-          const ths = row.slice(0, cols);
-          const tds = row.slice(cols);
+    {headData.length > 0 && (
+      <thead>
+        {headData.map((row) => {
           return (
             <tr>
-              {ths.map((cell) => {
+              {row.map((cell) => {
                 if (typeof cell === 'string') {
                   return <th>{cell}</th>;
                 } else {
                   const [text, opt] = cell;
-                  const {
-                    rSpan: rowspan,
-                    rawHTML = false,
-                    cSpan: colspan,
-                    class: cName,
-                  } = opt;
+                  const { rSpan: rowspan, rawHTML = false, cSpan: colspan, class: cName } = opt;
 
                   return (
                     <th {colspan} {rowspan} class={cName}>
@@ -92,29 +47,49 @@ const headCols = typeof h_ === 'number' ? [...Array(rowNum)].map(() => h_) : h_;
                   );
                 }
               })}
-              {tds.map((cell) => {
-                if (typeof cell === 'string') {
-                  return <td>{cell}</td>;
-                } else {
-                  const [text, opt] = cell;
-                  const {
-                    rSpan: rowspan,
-                    rawHTML = false,
-                    cSpan: colspan,
-                    class: cName,
-                  } = opt;
-
-                  return (
-                    <td {colspan} {rowspan} class={cName}>
-                      {rawHTML ? <Fragment set:html={text} /> : text}
-                    </td>
-                  );
-                }
-              })}
             </tr>
           );
-        })
-      }
+        })}
+      </thead>
+    )}
+    <tbody>
+      {bodyData.map((row, i) => {
+        const cols = headCols.at(i) ?? 0;
+        const ths = row.slice(0, cols);
+        const tds = row.slice(cols);
+        return (
+          <tr>
+            {ths.map((cell) => {
+              if (typeof cell === 'string') {
+                return <th>{cell}</th>;
+              } else {
+                const [text, opt] = cell;
+                const { rSpan: rowspan, rawHTML = false, cSpan: colspan, class: cName } = opt;
+
+                return (
+                  <th {colspan} {rowspan} class={cName}>
+                    {rawHTML ? <Fragment set:html={text} /> : text}
+                  </th>
+                );
+              }
+            })}
+            {tds.map((cell) => {
+              if (typeof cell === 'string') {
+                return <td>{cell}</td>;
+              } else {
+                const [text, opt] = cell;
+                const { rSpan: rowspan, rawHTML = false, cSpan: colspan, class: cName } = opt;
+
+                return (
+                  <td {colspan} {rowspan} class={cName}>
+                    {rawHTML ? <Fragment set:html={text} /> : text}
+                  </td>
+                );
+              }
+            })}
+          </tr>
+        );
+      })}
     </tbody>
   </table>
 </div>

@@ -50,9 +50,7 @@ x = \frac{-a_1 \pm \sqrt{a_1^2 - 4a_0a_2}}{2a_2}
 \end{gather*}
 $$
 
-
 ## 3次方程式
-
 
 $$
 a_3 x^3 + a_2 x^2 + a_1 x + a_0 = 0
@@ -161,7 +159,6 @@ $$
 v = -\frac{c_1}{3u} = -\frac{c_1\omega^{-k}}{3}\left(-\frac{c_0}{2} + \sqrt{\left(\frac{c_0}{2}\right)^2 + \left(\frac{c_1}{3}\right)^3}\right)^{-1/3} \quad (k = 0, 1, 2)
 \end{alignedat}
 $$
-
 
 よって、以下の三つの解が得られる。
 
@@ -724,7 +721,6 @@ $$
 $$
 t = \sqrt{7} \pm \sqrt{5 + \sqrt{7}}
 $$
-
 
 $t^2 + 2\sqrt{7}t + 2 + \sqrt{7} = 0$ の解も同様に求めると
 

@@ -12,21 +12,20 @@ interface Props {
 }
 
 const pathname = Astro.originPathname;
-const { title, description, katex, fonts } =
-  Astro.props.pageData ?? getPageData(pathname);
+const { title, description, katex, fonts } = Astro.props.pageData ?? getPageData(pathname);
 const isHome = pathname === '/';
 const fullTitle = isHome ? SITE_NAME : `${title} | ${SITE_NAME}`;
 ---
 
 <!doctype html>
-<html lang='ja'>
+<html lang="ja">
   <head>
-    <meta charset='utf-8' />
-    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
-    <link rel='icon' type='image/svg+xml' href='/icon.svg' />
-    <meta name='generator' content={Astro.generator} />
-    <link rel='sitemap' href='/sitemap-index.xml' />
-    <meta name='theme-color' content='#ddd6fe' />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta name="theme-color" content="#ddd6fe" />
     <Preloads {katex} {fonts} />
     <OGP title={fullTitle} {description} path={pathname} />
     <LoadColorScheme />
@@ -38,7 +37,7 @@ const fullTitle = isHome ? SITE_NAME : `${title} | ${SITE_NAME}`;
   </body>
 </html>
 
-<style lang='postcss'>
+<style lang="postcss">
   @reference '$/styles/app.css';
 
   @layer components {

@@ -1,17 +1,11 @@
 import { querySelectorAll, querySelector } from './helpers';
 
-let dAndCSet:
-  | readonly (readonly [HTMLDetailsElement, HTMLDivElement])[]
-  | undefined;
+let dAndCSet: readonly (readonly [HTMLDetailsElement, HTMLDivElement])[] | undefined;
 
 function getDAndCSet() {
   if (!dAndCSet) {
-    const d_ = querySelectorAll(
-      document,
-      '.__sidemenu-root > details',
-      HTMLDetailsElement,
-    );
-    
+    const d_ = querySelectorAll(document, '.__sidemenu-root > details', HTMLDetailsElement);
+
     dAndCSet = d_.map((details) => {
       const content = querySelector(details as ParentNode, '.__content', HTMLDivElement);
       return [details, content];

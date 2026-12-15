@@ -10,7 +10,7 @@ interface Props {
 const { data } = Astro.props;
 ---
 
-<ul class='__card-list'>
+<ul class="__card-list">
   {data.map(({ title, desc, href }) => {
     return (
       <li>
@@ -23,7 +23,7 @@ const { data } = Astro.props;
   })}
 </ul>
 
-<style lang='postcss'>
+<style lang="postcss">
   @reference '$/styles/app.css';
 
   @layer components {

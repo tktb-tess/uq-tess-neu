@@ -11,22 +11,22 @@ description: トルコ語 動詞
 トルコ語の動詞の接辞は概ね以下の順番になる。
 
 > \[語幹\]
-> 
+>
 > (-\[態\])
-> 
+>
 > (-\[否定, 不能\])
-> 
+>
 > (-\[可能・推量\])
-> 
+>
 > -\[相\]
-> 
+>
 > (\-\[繋辞相\])
-> 
+>
 > \-\[人称\]
 
 その他動詞に関する事項は以下の通り。
 
-- *yemek, demek* は、yで始まる接辞が続く際、 ye- → yi-, de- → di- と母音が変化する。
+- _yemek, demek_ は、yで始まる接辞が続く際、 ye- → yi-, de- → di- と母音が変化する。
 
   > ye- + -(y)Abil + -Vr → y**i**yebilir
 
@@ -52,7 +52,6 @@ description: トルコ語 動詞
   - それ以外の子音で終わる場合は -Il になる。
 
     > iç → iç**il**-
-
 
 - 使役接辞 -dIr-, -t-, -Ir-, -It-, -Ar- も動詞によってどれが来るか異なる。以下のルールで決まる。
 
@@ -134,7 +133,7 @@ description: トルコ語 動詞
 
   - 語幹が1音節であるが -Ir をとる例外的な動詞は以下の14種である。
 
-    > *almak, bilmek, bulmak, denmek, durmak, gelmek, görmek, kalmak, olmak, ölmek, sanmak, varmak, vermek, vurmak*
+    > _almak, bilmek, bulmak, denmek, durmak, gelmek, görmek, kalmak, olmak, ölmek, sanmak, varmak, vermek, vurmak_
 
 - 継続形 -Iyor の o は母音調和しない。後ろに来る接辞は必ず u/a 系になる。
 
