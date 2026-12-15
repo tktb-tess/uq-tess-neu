@@ -14,5 +14,8 @@
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.27.0"
+  "packageManager": "pnpm@12.27.0",
+  "devDependencies": {
+    "oxfmt": "^0.83.0"
+  }
 }
