@@ -1,4 +1,5 @@
 ---
+import BaseLayout from './BaseLayout.astro';
 import BreadCrumb from '$/components/BreadCrumb.astro';
 import DrawerMenu from '$/components/DrawerMenu.astro';
 import SideMenu from '$/components/SideMenu.astro';
@@ -8,10 +9,8 @@ import XHeader from '$/components/XHeader.astro';
 import { SITE_NAME } from '$/modules/consts';
 import { getPageData, type PageData } from '$/modules/data';
 
-import BaseLayout from './BaseLayout.astro';
-
 interface Props {
-  readonly pageData?: PageData;
+  readonly pageData?: PageData | undefined;
 }
 
 const { pageData } = Astro.props;

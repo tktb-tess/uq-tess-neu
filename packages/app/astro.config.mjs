@@ -32,7 +32,7 @@ const mdProcessor = unified({
 /** @type {import('astro').ViteUserConfig} */
 const viteConfig = {
   plugins: [tailwindcss()],
-  build: { minify: 'oxc' },
+  // build: { minify: 'oxc' },
 };
 
 export default defineConfig({

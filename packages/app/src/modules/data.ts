@@ -1,8 +1,8 @@
 export interface PageData {
   readonly title: string;
-  readonly description?: string;
-  readonly katex?: boolean;
-  readonly fonts?: string;
+  readonly description?: string | undefined;
+  readonly katex?: boolean | undefined;
+  readonly fonts?: string | undefined;
 }
 
 export type PageDataMap = ReadonlyMap<string, PageData>;

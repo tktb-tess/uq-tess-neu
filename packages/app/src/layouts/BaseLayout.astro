@@ -8,7 +8,7 @@ import { SITE_NAME } from '$/modules/consts';
 import { getPageData, type PageData } from '$/modules/data';
 
 interface Props {
-  readonly pageData?: PageData;
+  readonly pageData?: PageData | undefined;
 }
 
 const pathname = Astro.originPathname;

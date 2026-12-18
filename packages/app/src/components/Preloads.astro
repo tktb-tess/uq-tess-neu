@@ -1,7 +1,7 @@
 ---
 interface Props {
-  readonly katex?: boolean;
-  readonly fonts?: string;
+  readonly katex?: boolean | undefined;
+  readonly fonts?: string | undefined;
 }
 
 const { katex = false, fonts } = Astro.props;

@@ -4,7 +4,7 @@ import { BASE_URL, SITE_NAME } from '$/modules/consts';
 interface Props {
   readonly title: string;
   readonly path: string;
-  readonly description?: string;
+  readonly description?: string | undefined;
 }
 
 const { title, description = title, path } = Astro.props;
