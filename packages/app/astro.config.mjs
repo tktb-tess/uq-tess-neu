@@ -8,6 +8,33 @@ import tailwindcss from '@tailwindcss/vite';
 import * as P from '@uq-tess/plugin';
 import { defineConfig } from 'astro/config';
 
+const mdProcessor = unified({
+  remarkPlugins: [P.remarkMath, P.remarkDirective, [P.remarkToc, { heading: '目次' }]],
+  remarkRehype: {
+    handlers: {
+      table: P.tableHandler,
+      textDirective: P.tdHandler,
+    },
+  },
+  rehypePlugins: [
+    P.rehypeKatex,
+    rehypeHeadingIds,
+    [
+      P.rehypeAutolinkHeadings,
+      {
+        behavior: 'wrap',
+        properties: { className: ['auto-link'] },
+      },
+    ],
+  ],
+});
+
+/** @type {import('astro').ViteUserConfig} */
+const viteConfig = {
+  plugins: [tailwindcss()],
+  build: { minify: 'oxc' },
+};
+
 export default defineConfig({
   adapter: cloudflare(),
   output: 'static',
@@ -24,30 +51,11 @@ export default defineConfig({
       },
     }),
   ],
-  vite: { plugins: [tailwindcss()] },
+  vite: viteConfig,
   server: { port: 8000 },
   build: { inlineStylesheets: 'never' },
   markdown: {
-    processor: unified({
-      remarkPlugins: [P.remarkMath, P.remarkDirective, [P.remarkToc, { heading: '目次' }]],
-      remarkRehype: {
-        handlers: {
-          table: P.tableHandler,
-          textDirective: P.tdHandler,
-        },
-      },
-      rehypePlugins: [
-        P.rehypeKatex,
-        rehypeHeadingIds,
-        [
-          P.rehypeAutolinkHeadings,
-          {
-            behavior: 'wrap',
-            properties: { className: ['auto-link'] },
-          },
-        ],
-      ],
-    }),
+    processor: mdProcessor,
     shikiConfig: {
       theme: 'github-dark',
       transformers: [transformerNotationDiff()],
