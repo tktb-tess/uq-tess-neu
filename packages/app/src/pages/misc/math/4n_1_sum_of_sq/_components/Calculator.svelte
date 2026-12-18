@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { cornacchia, bailliePSW } from '@tktb-tess/util-fns/baillie_psw';
   import { Failed, Success, type Result } from '$/modules/result';
+  import { cornacchia, bailliePSW } from '@tktb-tess/util-fns/baillie_psw';
   import { renderToString } from 'katex';
 
   let n: bigint = $state(0n);
@@ -89,14 +89,14 @@
 
   @layer components {
     .__cornacchia {
-      @apply flex flex-col gap-y-4 text-center *:mbs-0 my-4;
+      @apply my-4 flex flex-col gap-y-4 text-center *:mbs-0;
 
       .__input-text {
         @apply font-mono;
       }
 
       .__input {
-        @apply inline-block min-inline-0 inline-45 mx-auto border border-border rounded-sm px-1 font-mono;
+        @apply border-border mx-auto inline-block rounded-sm border px-1 font-mono inline-45 min-inline-0;
       }
     }
   }

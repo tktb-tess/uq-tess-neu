@@ -7,10 +7,10 @@
   ],
   "type": "module",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
+    "dev": "cf dev",
+    "build": "cf build",
     "preview": "astro preview",
-    "build-preview": "astro build && astro preview",
+    "build-preview": "pnpm run build && pnpm run preview",
     "pack-doc": "pnpm run build && pnpm pack --out ./arch/%s.tgz"
   },
   "devDependencies": {
@@ -24,9 +24,9 @@
     "@tktb-tess/xenharmonic-tool": "^0.6.1",
     "@uq-tess/plugin": "workspace:*",
     "astro": "^7.5.1",
-    "cf": "1.0.0-rc.9",
+    "cf": "^1.1.0",
     "katex": "~0.16.47",
-    "svelte": "^5.60.2",
+    "svelte": "^5.61.1",
     "tailwindcss": "^4.3.5",
     "type-fest": "^5.10.0",
     "valibot": "^1.6.0"

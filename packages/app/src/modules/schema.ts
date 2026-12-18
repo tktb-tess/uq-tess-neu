@@ -1,6 +1,7 @@
-import * as v from 'valibot';
-import { Success, Failed, type Result } from './result';
 import type { ReadonlyDeep } from 'type-fest';
+import * as v from 'valibot';
+
+import { Success, Failed, type Result } from './result';
 
 const todayWordSchema = v.object({
   name: v.string(),

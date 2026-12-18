@@ -9,9 +9,7 @@ interface Props {}
 
   @layer components {
     #to-top-btn {
-      @apply hidden fixed inset-e-6 inset-be-6
-        p-4 rounded-sm bg-accent opacity-0
-        transition-[background-color,opacity,display] transition-discrete;
+      @apply bg-accent fixed inset-e-6 inset-be-6 hidden rounded-sm p-4 opacity-0 transition-[background-color,opacity,display] transition-discrete;
 
       @apply hover-focus:bg-accent/70;
 
@@ -22,8 +20,7 @@ interface Props {}
 
     #to-top-btn::before {
       content: '';
-      @apply size-2 border-l-2 border-t-2 border-textinv
-        translate-y-0.5 rotate-45 transition-transform;
+      @apply border-textinv size-2 translate-y-0.5 rotate-45 border-t-2 border-l-2 transition-transform;
     }
 
     @media (any-hover: hover) {

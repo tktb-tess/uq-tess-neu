@@ -1,9 +1,9 @@
-import type * as Mdast from 'mdast';
 import type * as Hast from 'hast';
+import { fromHtmlIsomorphic } from 'hast-util-from-html-isomorphic';
+import { h } from 'hastscript';
+import type * as Mdast from 'mdast';
 import type { TextDirective } from 'mdast-util-directive';
 import { toHast, type Handler } from 'mdast-util-to-hast';
-import { h } from 'hastscript';
-import { fromHtmlIsomorphic } from 'hast-util-from-html-isomorphic';
 
 const emptyText: Hast.Text = {
   type: 'text',

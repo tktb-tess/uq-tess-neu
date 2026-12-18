@@ -16,7 +16,7 @@ interface Props {}
 
   @layer components {
     .__title-header-root {
-      @apply grid block-lvh grid-rows-[2fr_1fr] place-items-center-safe py-12 overflow-clip bg-black text-white;
+      @apply grid grid-rows-[2fr_1fr] place-items-center-safe overflow-clip bg-black py-12 text-white block-lvh;
       --start: hsl(270 100 40 / 40%);
       background-image: linear-gradient(to bottom right in oklch, var(--start), transparent 80%);
     }
@@ -38,7 +38,7 @@ interface Props {}
     }
 
     .__name {
-      @apply mx-auto px-6 text-7xl 2xl:text-8xl font-title font-extralight italic -skew-4;
+      @apply font-title mx-auto -skew-4 px-6 text-7xl font-extralight italic 2xl:text-8xl;
       text-align-last: justify;
       inline-size: min(960px, 100%);
     }

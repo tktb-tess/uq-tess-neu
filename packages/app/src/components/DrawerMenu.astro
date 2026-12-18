@@ -28,7 +28,7 @@ import SideMenu from './SideMenu.astro';
 
   @layer components {
     #sidemenu-drawer {
-      @apply flex flex-col inset-0 gap-2 py-2 max-inline-65 me-auto bg-main;
+      @apply bg-main inset-0 me-auto flex flex-col gap-2 py-2 max-inline-65;
 
       &::backdrop {
         @apply bg-black/40;
@@ -57,16 +57,16 @@ import SideMenu from './SideMenu.astro';
     }
 
     #sidemenu-drawer-open-btn {
-      @apply flex-col fixed inset-s-2 inset-bs-2 gap-2 px-2.25 py-2;
+      @apply fixed inset-s-2 inset-bs-2 flex-col gap-2 px-2.25 py-2;
       @apply max-xl:flex xl:hidden;
 
       > span {
-        @apply border-bs border-textinv inline-4.75;
+        @apply border-textinv border-bs inline-4.75;
       }
     }
 
     #sidemenu-drawer-close-btn {
-      @apply self-start ms-4 grid px-2 py-4.25 place-content-center-safe;
+      @apply ms-4 grid place-content-center-safe self-start px-2 py-4.25;
 
       &::before,
       &::after {

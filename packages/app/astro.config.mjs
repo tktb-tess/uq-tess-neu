@@ -1,12 +1,12 @@
 // @ts-check
-import { defineConfig } from 'astro/config';
 import cloudflare from '@astrojs/cloudflare';
-import tailwindcss from '@tailwindcss/vite';
-import svelte from '@astrojs/svelte';
 import { rehypeHeadingIds, unified } from '@astrojs/markdown-remark';
 import sitemap, { ChangeFreqEnum } from '@astrojs/sitemap';
+import svelte from '@astrojs/svelte';
 import { transformerNotationDiff } from '@shikijs/transformers';
+import tailwindcss from '@tailwindcss/vite';
 import * as P from '@uq-tess/plugin';
+import { defineConfig } from 'astro/config';
 
 export default defineConfig({
   adapter: cloudflare(),

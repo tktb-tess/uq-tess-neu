@@ -51,11 +51,11 @@
   h4,
   h5,
   h6 {
-    @apply font-medium text-accent font-serif;
+    @apply text-accent font-serif font-medium;
   }
 
   h2 {
-    @apply text-3xl border-s-3 border-be ps-2 pbe-1;
+    @apply border-s-3 border-be ps-2 pbe-1 text-3xl;
   }
 
   h3 {
@@ -80,7 +80,7 @@
 
   h5,
   h6 {
-    @apply font-semibold text-base;
+    @apply text-base font-semibold;
   }
 
   :not(li) > * + :where(p, ul, ol, pre) {
@@ -109,7 +109,7 @@
   }
 
   blockquote {
-    @apply my-4 mx-3 px-3 py-1 border-s-2 border-accent bg-quote-bg;
+    @apply border-accent bg-quote-bg mx-3 my-4 border-s-2 px-3 py-1;
   }
 
   a:where(:any-link:not([aria-disabled='true'])) {
@@ -117,12 +117,12 @@
   }
 
   a:where([aria-disabled='true']) {
-    @apply opacity-100 text-link-disabled;
+    @apply text-link-disabled opacity-100;
   }
 
   input:where(:not([type]), [type='text']),
   textarea {
-    @apply font-mono px-1 border border-border rounded;
+    @apply border-border rounded border px-1 font-mono;
   }
 
   button,
@@ -131,11 +131,11 @@
   }
 
   code:where(:not(.astro-code code)) {
-    @apply bg-code-bg rounded px-1 dark:border dark:border-border-2;
+    @apply bg-code-bg dark:border-border-2 rounded px-1 dark:border;
   }
 
   .astro-code {
-    @apply p-4 rounded-lg my-figure;
+    @apply my-figure rounded-lg p-4;
 
     .line {
       @apply inline-block;
@@ -163,32 +163,32 @@
   }
 
   table {
-    @apply inline-max max-inline-full me-auto whitespace-nowrap wrap-normal;
+    @apply me-auto wrap-normal whitespace-nowrap inline-max max-inline-full;
 
     :where(& > thead > tr:last-child) {
-      @apply border-be-3 border-double border-border-2;
+      @apply border-border-2 border-be-3 border-double;
     }
 
     :where(& > :is(thead, tbody) > tr:not(:last-child)) {
-      @apply border-be border-border;
+      @apply border-border border-be;
     }
 
     :where(& > :is(thead, tbody) > tr > :is(td, th):is(:not(:first-child), .need-border)) {
-      @apply border-s border-border;
+      @apply border-border border-s;
     }
 
     :where(td, th) {
-      @apply text-base text-start py-1.25 px-2.5;
+      @apply px-2.5 py-1.25 text-start text-base;
       word-break: normal;
     }
   }
 
   .table-container:where(:has(> table)) {
-    @apply overflow-auto max-inline-full my-figure scrollbar-thin;
+    @apply my-figure scrollbar-thin overflow-auto max-inline-full;
   }
 
   hr {
-    @apply block my-figure mx-auto inline-[unset] max-inline-160 border-border-2;
+    @apply my-figure border-border-2 mx-auto block inline-[unset] max-inline-160;
   }
 
   strong,
@@ -199,7 +199,7 @@
 
   dialog,
   [popover] {
-    @apply fixed size-[unset] max-w-[unset] max-h-[unset] text-[unset] overscroll-y-contain overflow-y-auto;
+    @apply fixed size-[unset] max-h-[unset] max-w-[unset] overflow-y-auto overscroll-y-contain text-[unset];
     background: unset;
   }
 
@@ -217,7 +217,7 @@
   }
 
   summary {
-    @apply block list-[''] cursor-pointer;
+    @apply block cursor-pointer list-[''];
 
     /* for Safari */
     &::-webkit-details-marker {
@@ -228,13 +228,11 @@
 
 @layer components {
   .btn-theme-1 {
-    @apply bg-accent transition-colors rounded
-      text-textinv no-underline leading-none
-      hover-focus:bg-accent-lighter;
+    @apply bg-accent text-textinv hover-focus:bg-accent-lighter rounded leading-none no-underline transition-colors;
   }
 
   .ext-link-icon {
-    @apply inline-block inline-3 block-auto ms-0.5;
+    @apply ms-0.5 inline-block block-auto inline-3;
   }
 
   .auto-link {
@@ -242,8 +240,7 @@
 
     &::before {
       content: url('/ext_link_icon.svg');
-      @apply absolute inset-bs-[calc(50%-.5em)] inline-[.6em]
-        block-auto leading-none invisible opacity-0;
+      @apply invisible absolute inset-bs-[calc(50%-.5em)] leading-none opacity-0 block-auto inline-[.6em];
     }
 
     @media (any-hover: hover) {
@@ -267,5 +264,5 @@
 }
 
 .katex-display .katex-html {
-  @apply my-figure overflow-x-auto py-2 scrollbar-thin;
+  @apply my-figure scrollbar-thin overflow-x-auto py-2;
 }

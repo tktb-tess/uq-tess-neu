@@ -23,5 +23,8 @@
   },
   "oxc.disableNestedConfig": true,
   "oxc.fmt.disableNestedConfig": true,
-  "editor.formatOnSave": true
+  "editor.formatOnSave": true,
+  "[svelte]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  }
 }

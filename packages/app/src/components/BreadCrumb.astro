@@ -1,7 +1,7 @@
 ---
+import HomeIcon from '$/assets/HomeIcon.svg';
 import { getPageData, type PageData } from '$/modules/data';
 import type { MarkdownLayoutProps } from 'astro';
-import HomeIcon from '$/assets/HomeIcon.svg';
 
 interface Props {
   readonly path: string;
@@ -44,7 +44,7 @@ const currentTitle = getTitle(path);
       return (
         <li>
           <a {href} {title}>
-            {title !== 'Home' ? title : <HomeIcon class="inline-4 block-auto" />}
+            {title !== 'Home' ? title : <HomeIcon class="block-auto inline-4" />}
           </a>
         </li>
       );
@@ -66,7 +66,7 @@ const currentTitle = getTitle(path);
     }
 
     ol {
-      @apply list-none flex flex-wrap gap-2 ps-0 m-0;
+      @apply m-0 flex list-none flex-wrap gap-2 ps-0;
     }
 
     li {
@@ -75,11 +75,11 @@ const currentTitle = getTitle(path);
 
     a,
     li:not(:first-child)::before {
-      @apply block flex-[initial] inline-max min-inline-0 leading-none;
+      @apply block flex-[initial] leading-none inline-max min-inline-0;
     }
 
     a[aria-current='page'] {
-      @apply font-semibold pointer-events-none text-text;
+      @apply text-text pointer-events-none font-semibold;
     }
 
     li:not(:first-child)::before {

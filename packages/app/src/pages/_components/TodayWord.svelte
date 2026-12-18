@@ -4,7 +4,7 @@
 
   type TodayWordResultAsync = Promise<Result<TodayWord, Error>>;
 
-  async function fetchTodayWord(): TodayWordResultAsync {
+  const fetchTodayWord = async (): TodayWordResultAsync => {
     try {
       const url = 'https://api.tktb-tess.dev/today-word/';
       const resp = await fetch(url, { signal: AbortSignal.timeout(30000) });
@@ -27,7 +27,7 @@
         return Failed(Error('unexpected error', { cause: e }));
       }
     }
-  }
+  };
 
   let result: TodayWordResultAsync = $state(fetchTodayWord());
 
@@ -80,8 +80,7 @@
           >
             <path
               d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2Zm6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1Z"
-            >
-            </path>
+            ></path>
           </svg>
         </a>
       </p>
@@ -108,8 +107,7 @@
 
   @layer components {
     .__today-word-rt {
-      @apply grid mx-auto inline-[min(720px,100%)] justify-items-center-safe
-        border border-border rounded-sm gap-y-6 py-6 my-figure;
+      @apply border-border my-figure mx-auto grid justify-items-center-safe gap-y-6 rounded-sm border py-6 inline-[min(720px,100%)];
     }
 
     h2,
@@ -162,7 +160,7 @@
     }
 
     .__zpdic-link {
-      @apply justify-self-end-safe me-4;
+      @apply me-4 justify-self-end-safe;
     }
   }
 </style>

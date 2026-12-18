@@ -1,12 +1,13 @@
 ---
-import BaseLayout from '$/layouts/BaseLayout.astro';
-import TitleHeader from './_components/TitleHeader.astro';
-import XFooter from '$/components/XFooter.astro';
-import CardList from './_components/CardList.astro';
 import ExtLink from '$/components/ExtLink.astro';
+import ToggleColorSchemeBtn from '$/components/ToggleColorSchemeBtn.svelte';
+import XFooter from '$/components/XFooter.astro';
+import BaseLayout from '$/layouts/BaseLayout.astro';
+
+import CardList from './_components/CardList.astro';
 import ExtLinkList from './_components/ExtLinkList.astro';
 import Heading from './_components/Heading.astro';
-import ToggleColorSchemeBtn from '$/components/ToggleColorSchemeBtn.svelte';
+import TitleHeader from './_components/TitleHeader.astro';
 
 interface Props {}
 ---
@@ -181,7 +182,7 @@ interface Props {}
       }
 
       main {
-        @apply px-gutter pbe-36 bg-main min-block-lvh;
+        @apply px-gutter bg-main pbe-36 min-block-lvh;
         grid-area: m;
       }
 
@@ -199,7 +200,7 @@ interface Props {}
     }
 
     .__youkoso {
-      @apply my-figure text-center p-0 border-none;
+      @apply my-figure border-none p-0 text-center;
     }
 
     .__mut-links > tbody a {
@@ -207,7 +208,7 @@ interface Props {}
     }
 
     .__color-scheme-btn {
-      @apply flex justify-end-safe my-4;
+      @apply my-4 flex justify-end-safe;
     }
   }
 </style>

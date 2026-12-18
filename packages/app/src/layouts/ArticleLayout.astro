@@ -1,13 +1,14 @@
 ---
-import BaseLayout from './BaseLayout.astro';
 import BreadCrumb from '$/components/BreadCrumb.astro';
+import DrawerMenu from '$/components/DrawerMenu.astro';
+import SideMenu from '$/components/SideMenu.astro';
+import ToggleColorSchemeBtn from '$/components/ToggleColorSchemeBtn.svelte';
 import XFooter from '$/components/XFooter.astro';
 import XHeader from '$/components/XHeader.astro';
-import SideMenu from '$/components/SideMenu.astro';
-import DrawerMenu from '$/components/DrawerMenu.astro';
-import ToggleColorSchemeBtn from '$/components/ToggleColorSchemeBtn.svelte';
-import { getPageData, type PageData } from '$/modules/data';
 import { SITE_NAME } from '$/modules/consts';
+import { getPageData, type PageData } from '$/modules/data';
+
+import BaseLayout from './BaseLayout.astro';
 
 interface Props {
   readonly pageData?: PageData;
@@ -85,7 +86,7 @@ const h1Title = isHome ? SITE_NAME : title;
 
     main {
       grid-area: m;
-      @apply px-gutter pbe-36 bg-main min-block-lvh border-x border-border;
+      @apply px-gutter bg-main border-border border-x pbe-36 min-block-lvh;
     }
 
     footer {
@@ -106,12 +107,12 @@ const h1Title = isHome ? SITE_NAME : title;
     }
 
     .__sticky {
-      @apply sticky inset-bs-2 overflow-y-auto scrollbar-thin;
+      @apply sticky inset-bs-2 scrollbar-thin overflow-y-auto;
       max-block-size: calc(100lvh - var(--spacing) * 2);
     }
 
     .__color-scheme-btn {
-      @apply flex justify-end-safe my-4;
+      @apply my-4 flex justify-end-safe;
     }
   }
 </style>
