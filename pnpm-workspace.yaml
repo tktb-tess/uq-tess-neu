@@ -1,21 +1,10 @@
 allowBuilds:
-  esbuild: true
   workerd: true
 
 minimumReleaseAge: 4320
 
 minimumReleaseAgeExclude:
   - '@tktb-tess/'
-  - vite-plus
-  - '@voidzero-dev/*'
-  - oxlint
-  - '@oxlint/*'
-  - tsrs
-  - '@tsrs/*'
-  - oxfmt
-  - '@oxfmt/*'
-  - vitest
-  - '@vitest/*'
 
 packages:
   - 'packages/*'
