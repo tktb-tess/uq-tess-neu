@@ -20,15 +20,15 @@
     "@astrojs/svelte": "^9.1.7",
     "@shikijs/transformers": "^4.6.1",
     "@tailwindcss/vite": "^4.3.5",
-    "@tktb-tess/util-fns": "^0.13.9",
+    "@tktb-tess/util-fns": "^0.14.0",
     "@tktb-tess/xenharmonic-tool": "^0.6.1",
     "@uq-tess/plugin": "workspace:*",
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "cf": "^1.1.0",
     "katex": "~0.16.47",
     "svelte": "^5.61.1",
     "tailwindcss": "^4.3.5",
-    "type-fest": "^5.10.0",
+    "type-fest": "catalog:",
     "typescript": "catalog:",
     "valibot": "^1.6.0"
   }

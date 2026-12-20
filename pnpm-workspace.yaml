@@ -12,3 +12,4 @@ packages:
 catalog:
   typescript: ^6.0.3
   '@types/node': ^26.6.12
+  type-fest: ^6.0.3
