@@ -1,7 +1,7 @@
 import { defineConfig, type OxfmtConfig } from 'oxfmt';
 
 export default defineConfig({
-  ignorePatterns: [],
+  ignorePatterns: ['pnpm-lock.yaml'],
   useTabs: false,
   tabWidth: 2,
   singleQuote: true,
