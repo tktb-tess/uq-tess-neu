@@ -1,6 +1,7 @@
 {
   "extends": "astro/tsconfigs/strict",
   "compilerOptions": {
+    "types": ["./.cloudflare/types/index.d.ts"],
     "verbatimModuleSyntax": true,
     "isolatedModules": true,
     "noUncheckedIndexedAccess": true,
@@ -9,11 +10,13 @@
     "exactOptionalPropertyTypes": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
+    "allowJs": true,
+    "checkJs": true,
     "paths": {
       "$/*": ["./src/*"]
     }
   },
 
-  "include": [".astro/types.d.ts", "**/*"],
+  "include": [".astro/types.d.ts", "src", "*.config.ts", "*.config.js", "*.config.mjs"],
   "exclude": ["dist"]
 }

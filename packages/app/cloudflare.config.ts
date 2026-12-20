@@ -1,4 +1,4 @@
-import { defineConfig } from 'cf/config';
+import { defineConfig, bindings } from 'cf/config';
 
 export default defineConfig({
   worker: {
@@ -12,9 +12,13 @@ export default defineConfig({
       issues: { enabled: true },
       traces: { enabled: true },
     },
+    env: {
+      SITE_NAME: bindings.text('悠久肆方体'),
+      BASE_URL: bindings.text('https://tktb-tess.dev'),
+    },
     assets: {
       notFoundHandling: '404-page',
     },
-    domains: ['tktb-tess.dev'],
+    domains: ['tktb-tess.dev', 'www.tktb-tess.dev'],
   },
 });

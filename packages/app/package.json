@@ -29,6 +29,7 @@
     "svelte": "^5.61.1",
     "tailwindcss": "^4.3.5",
     "type-fest": "^5.10.0",
+    "typescript": "catalog:",
     "valibot": "^1.6.0"
   }
 }

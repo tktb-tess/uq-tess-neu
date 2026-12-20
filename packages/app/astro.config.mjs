@@ -1,4 +1,3 @@
-// @ts-check
 import cloudflare from '@astrojs/cloudflare';
 import { rehypeHeadingIds, unified } from '@astrojs/markdown-remark';
 import sitemap, { ChangeFreqEnum } from '@astrojs/sitemap';
@@ -32,7 +31,7 @@ const mdProcessor = unified({
 /** @type {import('astro').ViteUserConfig} */
 const viteConfig = {
   plugins: [tailwindcss()],
-  // build: { minify: 'oxc' },
+  build: { minify: 'oxc' },
 };
 
 export default defineConfig({
