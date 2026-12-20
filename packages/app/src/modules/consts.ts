@@ -1,5 +1,5 @@
-export const SITE_NAME = '悠久肆方体';
-export const BASE_URL = 'https://tktb-tess.dev';
+// const SITE_NAME = '悠久肆方体';
+// const BASE_URL = 'https://tktb-tess.dev';
 
 export type ColorScheme = 'light dark' | 'light' | 'dark';
 

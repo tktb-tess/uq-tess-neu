@@ -6,9 +6,8 @@ import SideMenu from '$/components/SideMenu.astro';
 import ToggleColorSchemeBtn from '$/components/ToggleColorSchemeBtn.svelte';
 import XFooter from '$/components/XFooter.astro';
 import XHeader from '$/components/XHeader.astro';
-import { SITE_NAME } from '$/modules/consts';
 import { getPageData, type PageData } from '$/modules/data';
-import {} from 'cloudflare:workers';
+import { env } from 'cloudflare:workers';
 
 interface Props {
   readonly pageData?: PageData | undefined;
@@ -19,7 +18,7 @@ const { pageData } = Astro.props;
 const pathname = Astro.originPathname;
 const { title } = pageData ?? getPageData(pathname);
 const isHome = pathname === '/';
-const h1Title = isHome ? SITE_NAME : title;
+const h1Title = isHome ? env.SITE_NAME : title;
 ---
 
 <BaseLayout {pageData}>

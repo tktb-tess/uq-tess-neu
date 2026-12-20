@@ -1,5 +1,5 @@
 ---
-import { BASE_URL, SITE_NAME } from '$/modules/consts';
+import { env } from 'cloudflare:workers';
 
 interface Props {
   readonly title: string;
@@ -7,6 +7,7 @@ interface Props {
   readonly description?: string | undefined;
 }
 
+const { BASE_URL, SITE_NAME } = env;
 const { title, description = title, path } = Astro.props;
 const pageURL = new URL(path, BASE_URL).href;
 const linkCardURL = new URL('/link_card.png', BASE_URL).href;
